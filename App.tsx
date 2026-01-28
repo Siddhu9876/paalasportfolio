@@ -85,7 +85,7 @@ function App() {
             </h1>
 
             <p className="text-gray-400 text-lg tracking-wide">
-              Musician • Lyricist • Singer
+              Musician • Lyricist • Singe
             </p>
           </div>
 
